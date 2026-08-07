@@ -1,0 +1,12 @@
+TASK: Break the research topic below into {max_sub_queries} focused,
+non-overlapping search-engine queries that together would surface the
+information needed to research it thoroughly (definitions, current state,
+comparisons, expert opinions, recent developments, and counterpoints, as
+relevant to the topic).
+
+TOPIC: {topic}
+
+Respond ONLY with JSON in this exact schema:
+{{
+  "sub_queries": ["...", "...", "..."]
+}}

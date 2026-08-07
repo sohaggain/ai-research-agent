@@ -1,0 +1,25 @@
+TASK: Compare the findings collected below across sources. Identify the key
+dimensions along which the sources agree, disagree, or add complementary
+information relevant to the research topic.
+
+RESEARCH TOPIC: {topic}
+
+FINDINGS (each tagged with its source URL):
+---
+{findings_block}
+---
+
+Respond ONLY with JSON in this exact schema:
+{{
+  "comparison": [
+    {{
+      "dimension": "short label for what is being compared, e.g. 'Cost', 'Performance', 'Adoption timeline'",
+      "summary": "1-3 sentence synthesis of what the sources say about this dimension",
+      "supporting_sources": ["https://...", "https://..."],
+      "agreement_level": "consistent | mixed | conflicting"
+    }}
+  ]
+}}
+
+Identify 3-6 dimensions. Prefer dimensions that are actually contested or
+that materially affect a decision, over trivial ones.

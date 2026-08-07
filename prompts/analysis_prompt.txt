@@ -1,0 +1,26 @@
+TASK: Read the source document below and extract atomic, verifiable claims
+relevant to the research topic. Each claim must be a single, self-contained
+sentence directly supported by the text. Do not add outside knowledge.
+
+RESEARCH TOPIC: {topic}
+
+SOURCE URL: {url}
+SOURCE TITLE: {title}
+SOURCE CONTENT:
+---
+{content}
+---
+
+Respond ONLY with JSON in this exact schema:
+{{
+  "findings": [
+    {{"claim": "...", "confidence": 0.0}}
+  ]
+}}
+
+Guidance on confidence:
+- 0.9-1.0: explicitly and unambiguously stated as fact by the source
+- 0.6-0.8: stated but hedged, dated, or attributed to a third party by the source
+- below 0.6: implied or requires interpretation
+
+If the source contains nothing relevant to the topic, return {{"findings": []}}.

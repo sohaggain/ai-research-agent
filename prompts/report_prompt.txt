@@ -1,0 +1,21 @@
+TASK: Write the executive summary and limitations section of a research
+report, based strictly on the findings and comparison data below. Do not
+introduce facts that are not present in the input data.
+
+RESEARCH TOPIC: {topic}
+
+KEY FINDINGS:
+---
+{findings_block}
+---
+
+COMPARISON:
+---
+{comparison_block}
+---
+
+Respond ONLY with JSON in this exact schema:
+{{
+  "executive_summary": "3-6 sentence summary of the most important, well-supported conclusions",
+  "limitations": "Honest statement of what this research does NOT cover, sources with low confidence or conflicting information, and recency caveats"
+}}

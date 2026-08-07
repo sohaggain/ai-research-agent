@@ -1,0 +1,31 @@
+[project]
+name = "ai-research-agent"
+version = "0.1.0"
+description = "AI research agent: search, read, analyze, compare, and generate cited reports"
+authors = [{ name = "Sohag Gain", email = "sohaggain650@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501", "B008"]  # B008: typer.Option()/Argument() in defaults is the required pattern
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
+disallow_untyped_defs = false
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-ra --cov=src --cov-report=term-missing"
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["src/cli.py"]
