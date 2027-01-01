@@ -22,5 +22,5 @@ pytest-mock==3.14.0
 respx==0.21.1
 
 # Lint/format
-ruff==0.8.4
+ruff==0.14.0
 mypy==1.13.0
